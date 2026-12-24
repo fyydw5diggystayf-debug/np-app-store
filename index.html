@@ -117,14 +117,14 @@
 </div>
 
 <script type="module">
-  import { initializeApp } from "https://gstatic.com";
-  import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://gstatic.com";
-  import { getDatabase, ref, push, onValue } from "https://gstatic.com";
+  import { initializeApp } from "https://www.gstatic.comfirebase-app.js";
+  import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.comfirebase-auth.js";
+  import { getDatabase, ref, push, onValue } from "https://www.gstatic.comfirebase-database.js";
 
   const firebaseConfig = {
     apiKey: "AIzaSyA16bWPvi4DTPi1ynZDMB_yM-fzwg2umc8",
-    authDomain: "firebaseapp.com",
-    databaseURL: "https://firebasedatabase.app",
+    authDomain: "np-app-store.firebaseapp.com",
+    databaseURL: "https://np-app-store-default-rtdb.asia-southeast1.firebasedatabase.app",
     projectId: "np-app-store",
     storageBucket: "np-app-store.firebasestorage.app",
     messagingSenderId: "978045646141",
